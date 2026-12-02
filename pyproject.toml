@@ -1,0 +1,36 @@
+[project]
+name = "databricks-self-healing-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "databricks-sdk>=0.169.0",
+    "fastapi>=0.165.0",
+    "langchain-google-genai>=4.5.1",
+    "langgraph>=1.2.23",
+    "langgraph-checkpoint-sqlite>=3.1.3",
+    "mlflow-skinny[databricks]>=3.18.0",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.3",
+    "python-dotenv>=1.2.4",
+    "sqlglot>=30.33.0",
+    "typer>=0.29.2",
+    "uvicorn>=0.54.0",
+]
+
+[project.scripts]
+databricks-self-healing-agent = "src.cli:app"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

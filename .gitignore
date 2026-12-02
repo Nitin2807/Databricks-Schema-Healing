@@ -1,0 +1,23 @@
+# Virtual Environment
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment Variables & Secrets
+.env
+*.local.env
+
+# Checkpoint databases & logs
+checkpoints/*.db
+checkpoints/*.db-shm
+checkpoints/*.db-wal
+mlruns/
+.pytest_cache/
+reports/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
